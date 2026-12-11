@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AdaEngine 1.1.0: Build, light, and animate 3D worlds - Новости Ada</title>
+    <meta name="description" content="A first look at AdaEngine and Ada Studio 1.1.0, with SAGA rendering, dynamic lighting, terrain tools, Full Body IK, and an expanded command line." />
+    <meta name="theme-color" content="#111111" />
+    <meta property="og:title" content="AdaEngine 1.1.0: Build, light, and animate 3D worlds - Новости Ada" />
+    <meta property="og:description" content="A first look at AdaEngine and Ada Studio 1.1.0, with SAGA rendering, dynamic lighting, terrain tools, Full Body IK, and an expanded command line." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://adaengine.org/ru/articles/introducing-adaengine-1-1-0" />
+    <meta property="og:image" content="https://adaengine.org/images/articles/adaengine-1-1-0/forest-terrain.jpg" />
+    <meta property="og:image:alt" content="AdaEngine 1.1.0: Build, light, and animate 3D worlds - Новости Ada" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://adaengine.org/images/articles/adaengine-1-1-0/forest-terrain.jpg" />
+    <meta name="twitter:image:alt" content="AdaEngine 1.1.0: Build, light, and animate 3D worlds - Новости Ada" />
+    <link rel="canonical" href="https://adaengine.org/ru/articles/introducing-adaengine-1-1-0" />
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    <link rel="alternate" type="application/rss+xml" title="Ada News" href="https://adaengine.org/rss.xml" />
+    <script defer src="https://metrics.adaengine.org/script.js" data-website-id="560e03b9-085c-4df4-b9e8-2beb7e76b575"></script>
+    <script type="module" crossorigin src="/assets/index-CNCQLnOo.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-VpCC-sec.css">
+      <link rel="alternate" hreflang="en" data-language-alternate href="https://adaengine.org/articles/introducing-adaengine-1-1-0" />
+    <link rel="alternate" hreflang="ru" data-language-alternate href="https://adaengine.org/ru/articles/introducing-adaengine-1-1-0" />
+    <link rel="alternate" hreflang="x-default" data-language-alternate href="https://adaengine.org/articles/introducing-adaengine-1-1-0" />
+    <meta property="og:locale" content="ru_RU" />
+  </head>
+  <body>
+    <div id="app"><main class="page-shell article-page-shell"><div class="container article-reading-layout"><article class="safe-area-insets article-page"><header class="article-hero"><a class="article-back-link" href="/ru/blog">К новостям</a><h1 lang="en">AdaEngine 1.1.0: Build, light, and animate 3D worlds</h1><div class="article_info">Автор: Vladislav Prusakov · <time datetime="2026-12-12">12 дек. 2026 г.</time> · 4 мин чтения</div><p class="article-item-description" lang="en">A first look at AdaEngine and Ada Studio 1.1.0, with SAGA rendering, dynamic lighting, terrain tools, Full Body IK, and an expanded command line.</p></header><p class="article-language-note">Эта статья пока доступна на английском языке.</p><div class="article-content" lang="en"><p>AdaEngine and Ada Studio 1.1.0 bring more of the 3D workflow into the editor. You can block out a level, sculpt the ground, build a material, and pose a character in the same project. Underneath, the engine moves to SAGA and adds dynamic global illumination that responds to changes at runtime.</p>
+<p><strong>Release preview.</strong> Version 1.1.0 is in preparation. The <a href="https://adaengine.org/download/" target="_blank" rel="noreferrer">download page</a> lists the builds that are currently available.</p>
+
+    <figure class="article-media article-media-image">
+      <img src="/images/articles/adaengine-1-1-0/forest-terrain.jpg" alt="A dirt path through a forest rendered by AdaEngine" loading="lazy" role="button" tabindex="0" aria-label="Open image fullscreen" data-article-lightbox-image />
+      <figcaption>A forest terrain test scene rendered in AdaEngine.</figcaption>
+    </figure>
+  
+<h2 id="build-levels-directly-in-ada-studio">Build levels directly in Ada Studio</h2>
+<p>Start with solid shapes and cut out openings with constructive solid geometry (CSG). The shapes stay editable, and Studio can generate collision for the result. Sculpt terrain around your level, then place decals on primitives and static or rigid meshes to add details like signs and road markings. Shader Graph lets you build reusable materials by connecting nodes and previewing the result.</p>
+<p><a href="https://github.com/AdaEngine/Ada/pull/228" target="_blank" rel="noreferrer">CSG tools</a> · <a href="https://github.com/AdaEngine/Ada/pull/210" target="_blank" rel="noreferrer">Terrain authoring</a> · <a href="https://github.com/AdaEngine/Ada/pull/229" target="_blank" rel="noreferrer">Decals</a> · <a href="https://github.com/AdaEngine/Ada/pull/198" target="_blank" rel="noreferrer">Shader Graph</a></p>
+<h2 id="animate-characters-and-sprites">Animate characters and sprites</h2>
+<p>Edit skeletal animation curves on a timeline and combine animation logic in a graph. Full Body IK lets you pose a character against several targets at once. For example, you can keep both feet planted while moving a hand toward a ledge. Ada Studio includes a starter humanoid rig, and the engine adds a 3D character controller, Box3D physics, and Recast navigation for gameplay.</p>
+
+    <figure class="article-media article-media-image">
+      <img src="/images/articles/adaengine-1-1-0/studio-full-body-ik.jpg" alt="Ada Studio showing a humanoid rig, animation timeline, and Full Body IK inspector" loading="lazy" role="button" tabindex="0" aria-label="Open image fullscreen" data-article-lightbox-image />
+      <figcaption>Full Body IK controls and the animation timeline in a Windows development build of Ada Studio.</figcaption>
+    </figure>
+  
+<p>For 2D projects, Studio can edit sprite clips, preview Spine skeletons, and adjust particle emitters and lifetime curves with a live preview. The engine supports atlas and Aseprite sprite animation, plus a pixel-perfect camera preset with integer scaling and full-resolution UI.</p>
+<p><a href="https://github.com/AdaEngine/Ada/pull/209" target="_blank" rel="noreferrer">Animation authoring</a> · <a href="https://github.com/AdaEngine/Ada/pull/246" target="_blank" rel="noreferrer">Full Body IK</a> · <a href="https://github.com/AdaEngine/Ada/pull/226" target="_blank" rel="noreferrer">3D character locomotion</a> · <a href="https://github.com/AdaEngine/Ada/blob/2c8b930e/Documentation/ParticleFX.md" target="_blank" rel="noreferrer">Particle FX</a></p>
+<h2 id="saga-rendering-and-dynamic-light">SAGA rendering and dynamic light</h2>
+<p>SAGA runs on Metal across supported Apple platforms, Vulkan on Windows, Linux, and Android, and WebGPU in the browser. Engine shaders now use WESL. The 3D renderer also gains procedural skies and volumetric clouds, with Neutral and Filmic presets for the camera.</p>
+
+    <figure class="article-media article-media-image">
+      <img src="/images/articles/adaengine-1-1-0/saga-materials.jpg" alt="Four differently shaded spheres on a red plane in a SAGA test scene" loading="lazy" role="button" tabindex="0" aria-label="Open image fullscreen" data-article-lightbox-image />
+      <figcaption>A Shader Graph material test rendered through SAGA on Windows.</figcaption>
+    </figure>
+  
+<p>Opt-in dynamic global illumination uses scene geometry and a surface cache to calculate diffuse bounce light without baking lighting or requiring ray-tracing hardware. Enclosed rooms receive less skylight, and bright or emissive surfaces can cast bounced light onto nearby objects. Dynamic GI has been verified on Windows Vulkan. It is also enabled on Linux Vulkan and macOS Metal, where hardware verification is pending. Web and mobile builds use ordinary lighting. Interactive path tracing is a separate opt-in mode, with hardware ray queries on supported desktop Vulkan devices.</p>
+<p><a href="https://github.com/AdaEngine/Ada/pull/214" target="_blank" rel="noreferrer">SAGA migration</a> · <a href="https://github.com/AdaEngine/Ada/blob/2c8b930e/Sources/AdaEngine/AdaEngine.docc/Articles/3D/DynamicGlobalIllumination.md" target="_blank" rel="noreferrer">Dynamic global illumination</a> · <a href="https://github.com/AdaEngine/Ada/pull/216" target="_blank" rel="noreferrer">Atmosphere and clouds</a> · <a href="https://github.com/AdaEngine/Ada/pull/234" target="_blank" rel="noreferrer">Interactive path tracing</a></p>
+<h2 id="a-faster-workflow-from-scene-to-play">A faster workflow from scene to Play</h2>
+<p>Common scene edits now update the native viewport in place. Drag across a numeric field to adjust a value, or click a reference count above an AdaScript or Swift declaration to jump to its uses. In the Agent chat, drop in a file or mark up a scene to show which part of the project you want to discuss. Desktop Studio can connect Ada AI to local MCP servers.</p>
+<p>Save frequently adjusted values, such as a scene&#39;s light intensity, as project controls in the desktop Tweaks panel. Studio also adds Cloud-backed collaboration sessions. Invite read-only guests to see the scene and follow another participant&#39;s camera during a review.</p>
+<p>AdaScript can handle UI events, define ECS systems and queries, and run functions marked with <code>@test</code>. Windows gains a standalone editor with native file drops and local project tools. The expanded <code>adastudio</code> CLI can manage projects and assets, validate changes, run tests, and deploy to Android, with commands varying by platform. Studio Web uses AdaWebPlayer for its viewport and Play, and Studio Mobile has an Android host for browsing, editing, and running AdaScript projects.</p>
+<p><a href="https://github.com/AdaEngine/Ada/pull/235" target="_blank" rel="noreferrer">Live scene edits</a> · <a href="https://github.com/AdaEngine/Ada/pull/267" target="_blank" rel="noreferrer">Tweaks</a> · <a href="https://github.com/AdaEngine/Ada/pull/271" target="_blank" rel="noreferrer">Collaboration sessions</a> · <a href="https://github.com/AdaEngine/Ada/pull/244" target="_blank" rel="noreferrer">AdaScript integration</a> · <a href="https://github.com/AdaEngine/Ada/blob/2c8b930e/Editor/Documentation/CLI.md" target="_blank" rel="noreferrer">Studio CLI guide</a></p>
+<h2 id="upgrading-an-existing-project">Upgrading an existing project</h2>
+<ul>
+<li><strong>Custom shaders.</strong> Port legacy Metal and GLSL shaders to WESL. <a href="https://github.com/AdaEngine/Ada/blob/2c8b930e/Sources/AdaEngine/AdaEngine.docc/Articles/Developers/WESLShaders.md" target="_blank" rel="noreferrer">WESL shader guide</a></li>
+<li><strong>Reflection API.</strong> Rename <code>EditorComponentReflection</code> and <code>EditorComponentReflectionRegistry</code> to <code>ComponentReflection</code> and <code>ComponentReflectionRegistry</code>. Related descriptor and field types now use <code>Reflected…</code> names. <a href="https://github.com/AdaEngine/Ada/blob/2c8b930e/Sources/AdaECS/Component/ComponentReflection.swift" target="_blank" rel="noreferrer">Current reflection API</a></li>
+<li><strong>Source builds.</strong> Use the toolchain pinned for your platform. Native Windows builds use Swift 6.3.1 and MSVC 14.44 or later. macOS, Linux, and WebAssembly builds use Swift 6.3.2. <a href="https://github.com/AdaEngine/Ada/blob/2c8b930e/Tools/ada-toolchain.json" target="_blank" rel="noreferrer">Toolchain pins</a></li>
+<li><strong>Examples.</strong> The technical demos are now standalone packages in <a href="https://github.com/AdaEngine/AdaExamples" target="_blank" rel="noreferrer">AdaExamples</a>.</li>
+</ul>
+<p><a href="https://github.com/AdaEngine/Ada/blob/2c8b930e/CHANGELOG.md" target="_blank" rel="noreferrer">AdaEngine changelog</a> · <a href="https://github.com/AdaEngine/Ada/blob/2c8b930e/Editor/CHANGELOG.md" target="_blank" rel="noreferrer">Ada Studio changelog</a> · <a href="https://adaengine.org/download/" target="_blank" rel="noreferrer">Download Ada</a></p></div></article></div></main></div>
+  </body>
+</html>
