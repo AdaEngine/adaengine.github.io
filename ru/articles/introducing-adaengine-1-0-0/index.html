@@ -19,8 +19,8 @@
     <link rel="icon" type="image/png" href="/images/favicon.png" />
     <link rel="alternate" type="application/rss+xml" title="Ada News" href="https://adaengine.org/rss.xml" />
     <script defer src="https://metrics.adaengine.org/script.js" data-website-id="560e03b9-085c-4df4-b9e8-2beb7e76b575"></script>
-    <script type="module" crossorigin src="/assets/index-BjWJToIT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-D8XSAILC.css">
+    <script type="module" crossorigin src="/assets/index-UKAWiRY-.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bg8AB0MY.css">
       <link rel="alternate" hreflang="en" data-language-alternate href="https://adaengine.org/articles/introducing-adaengine-1-0-0" />
     <link rel="alternate" hreflang="ru" data-language-alternate href="https://adaengine.org/ru/articles/introducing-adaengine-1-0-0" />
     <link rel="alternate" hreflang="x-default" data-language-alternate href="https://adaengine.org/articles/introducing-adaengine-1-0-0" />
@@ -655,7 +655,7 @@
 <p>The current runtime implements <code>editor.documents.read</code> and <code>editor.documents.write</code>. The static schema can describe a wider permission set, but this host does not yet expose network, process, clipboard, or workspace file APIs.</p>
 <p><strong>Reload lets you refine a tool without closing the project.</strong> A valid <code>.ui</code> reload preserves entered values. A successful script reload replaces its instance and registrations; an invalid script or interface keeps the previous working version active and reports diagnostics. The runtime bounds callback execution time, loops, memory, and recursion.</p>
 <p>This layer is available <strong>on macOS</strong>. iPadOS support, command, menu, and formatter registration, async callbacks, and marketplace distribution remain future steps. Panels use <code>.ui</code>.</p>
-<p>The <a href="https://github.com/AdaEngine/Ada/blob/main/Editor/Documentation/StudioTools.md" target="_blank" rel="noreferrer">Studio Tools documentation</a> covers lifecycle, bindings, scene access, and reload. You can copy the <a href="https://github.com/AdaEngine/Ada/tree/main/Editor/Documentation/Examples/StudioTools/LevelHelper" target="_blank" rel="noreferrer">complete Level Helper example</a> into your project&#39;s <code>Tools/LevelHelper/</code> directory.</p>
+<p>The <a href="https://docs.adaengine.org/adaengine/studiotools/" target="_blank" rel="noreferrer">Studio Tools documentation</a> covers lifecycle, bindings, scene access, and reload. You can copy the <a href="https://github.com/AdaEngine/Ada/tree/main/Editor/Documentation/Examples/StudioTools/LevelHelper" target="_blank" rel="noreferrer">complete Level Helper example</a> into your project&#39;s <code>Tools/LevelHelper/</code> directory.</p>
 <h3 id="adascript-addons-reusable-libraries">AdaScript addons: reusable libraries</h3>
 <p>Game logic can be packaged as an <strong>AdaScript addon</strong>, a library of functions, ECS systems, and scriptable behavior. Shared damage logic, inventory systems, or a character controller can be reused across games.</p>
 <p>A library lives in a separate repository. Its root contains <code>ada-library.json</code>, which describes its identifier, version, source files, and dependencies:</p>
@@ -840,8 +840,8 @@
 <p>The example assumes the multiplayer runtime is enabled, <code>MoveRight</code> / <code>MoveLeft</code> actions are configured, and the host creates players as they join the session. It is a foundation for movement logic; a game also needs to clear input on disconnects or timeouts and remove players who leave.</p>
 <p>Read more in the documentation:</p>
 <ul>
-<li><a href="https://github.com/AdaEngine/Ada/blob/main/Sources/AdaScripting/AdaScripting.docc/AdaScriptLanguage.md#multiplayer-schemas" target="_blank" rel="noreferrer">AdaScript: multiplayer schemas and RPCs</a> — declarations, command transmission, and receiver-side method execution.</li>
-<li><a href="https://github.com/AdaEngine/Ada/blob/main/Sources/AdaMultiplayer/AdaMultiplayer.docc/AdaMultiplayer.md" target="_blank" rel="noreferrer">AdaMultiplayer: runtime setup and transports</a> — plugin configuration, entity replication, and network sessions in Swift.</li>
+<li><a href="https://docs.adaengine.org/adascripting/adascriptlanguage/#Multiplayer-schemas" target="_blank" rel="noreferrer">AdaScript: multiplayer schemas and RPCs</a> — declarations, command transmission, and receiver-side method execution.</li>
+<li><a href="https://docs.adaengine.org/adamultiplayer/" target="_blank" rel="noreferrer">AdaMultiplayer: runtime setup and transports</a> — plugin configuration, entity replication, and network sessions in Swift.</li>
 </ul>
 
     <figure class="article-media article-media-image">
@@ -946,7 +946,7 @@
 <li><strong>Component insertion and removal:</strong> 592.45 ms → 20.23 ms.</li>
 <li><strong>InsertCoW workload:</strong> 299.37 ms → 10.13 ms.</li>
 </ul>
-<p>These are before-and-after measurements of a specific ECS storage optimization. They were taken on Apple arm64 with Swift 6.2.4 in Release, using three warmups and 30 measured samples. They describe those workloads, rather than an overall FPS improvement or a comparison of every feature across releases. <a href="https://github.com/AdaEngine/Ada/blob/main/Documentation/Performance/ECSStorageInPlace.md" target="_blank" rel="noreferrer">Methodology and full results</a>.</p>
+<p>These are before-and-after measurements of a specific ECS storage optimization. They were taken on Apple arm64 with Swift 6.2.4 in Release, using three warmups and 30 measured samples. They describe those workloads, rather than an overall FPS improvement or a comparison of every feature across releases. <a href="https://docs.adaengine.org/adaengine/ecsstoragebenchmark/" target="_blank" rel="noreferrer">Methodology and full results</a>.</p>
 <p>Studio also gained a <strong>Performance panel and Timeline</strong>: CPU update time, entity count, process memory, ECS system durations, and an event history with Chrome Trace export. This helps locate causes of delays while developing a game.</p>
 
     <figure class="article-media article-media-image">
@@ -1003,7 +1003,7 @@
     </figure>
   
 <p>Unity CLI launches the required editor in batch mode; builds can use the built-in path, a Build Profile, or a custom C# method. In Ada Studio, validation and export commands are bundled with the standalone app and use its project pipeline without starting the windowed runtime. In both cases, agents benefit from explicit commands, structured results, and repeatable operations. <a href="https://github.com/Unity-Technologies/skills/blob/main/skills/unity-cli/references/build-run-test.md" target="_blank" rel="noreferrer">Unity CLI documentation</a>, <a href="https://docs.unity.com/en-us/engine/6000.3/manual/building-and-publishing/build-command-line" target="_blank" rel="noreferrer">Unity batch mode</a>.</p>
-<p>Commands and current capabilities are described in the <a href="https://github.com/AdaEngine/Ada/blob/main/Editor/Documentation/CLI.md" target="_blank" rel="noreferrer">Ada Studio CLI documentation</a>. Builds require the relevant platform tools; Web export additionally uses a compatible Swift WebAssembly SDK.</p>
+<p>Commands and current capabilities are described in the <a href="https://docs.adaengine.org/adaengine/studiocli/" target="_blank" rel="noreferrer">Ada Studio CLI documentation</a>. Builds require the relevant platform tools; Web export additionally uses a compatible Swift WebAssembly SDK.</p>
 <h2 id="let-s-make-games">Let&#39;s make games</h2>
 <p>AdaEngine remains an open-source Swift project under the MIT license.</p>
 <p>Version 1.0.0 brings together the engine, visual tools, scripting language, AI workflows, and distribution infrastructure. For us, it is a significant step toward an environment where it is easy to experiment, build games, and share them.</p>

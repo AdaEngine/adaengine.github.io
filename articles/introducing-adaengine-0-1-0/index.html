@@ -19,8 +19,8 @@
     <link rel="icon" type="image/png" href="/images/favicon.png" />
     <link rel="alternate" type="application/rss+xml" title="Ada News" href="https://adaengine.org/rss.xml" />
     <script defer src="https://metrics.adaengine.org/script.js" data-website-id="560e03b9-085c-4df4-b9e8-2beb7e76b575"></script>
-    <script type="module" crossorigin src="/assets/index-BjWJToIT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-D8XSAILC.css">
+    <script type="module" crossorigin src="/assets/index-UKAWiRY-.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bg8AB0MY.css">
       <link rel="alternate" hreflang="en" data-language-alternate href="https://adaengine.org/articles/introducing-adaengine-0-1-0" />
     <link rel="alternate" hreflang="ru" data-language-alternate href="https://adaengine.org/ru/articles/introducing-adaengine-0-1-0" />
     <link rel="alternate" hreflang="x-default" data-language-alternate href="https://adaengine.org/articles/introducing-adaengine-0-1-0" />
@@ -106,7 +106,7 @@
   
 <p>That is enough to create a window and install the default engine plugins.</p>
 <p>The core philosophy is customization through plugins. Rendering, audio, input, events, UI, physics, scenes, sprites, and other features are added to an application through plugin composition. You can start with sensible defaults or build a smaller runtime by selecting only the parts you need.</p>
-<p>For more control, use <a href="https://docs.adaengine.org/documentation/adaapp/emptywindow" target="_blank" rel="noreferrer"><code>EmptyWindow</code></a> and add plugins manually:</p>
+<p>For more control, use <a href="https://docs.adaengine.org/adaapp/emptywindow" target="_blank" rel="noreferrer"><code>EmptyWindow</code></a> and add plugins manually:</p>
 
     <figure class="article-code-block">
       <figcaption>
@@ -126,7 +126,7 @@
 }</code></pre>
     </figure>
   
-<p><a href="https://docs.adaengine.org/documentation/adaengine/defaultplugins/" target="_blank" rel="noreferrer"><code>DefaultPlugins</code></a> is the bundle most users should start with. When you need a lighter runtime, you can disable parts of the bundle with <a href="https://docs.adaengine.org/documentation/adaengine/defaultplugins/disable(_:)" target="_blank" rel="noreferrer"><code>disable(_:)</code></a>.</p>
+<p><a href="https://docs.adaengine.org/adaengine/defaultplugins/" target="_blank" rel="noreferrer"><code>DefaultPlugins</code></a> is the bundle most users should start with. When you need a lighter runtime, you can disable parts of the bundle with <a href="https://docs.adaengine.org/adaengine/defaultplugins/disable(_:)" target="_blank" rel="noreferrer"><code>disable(_:)</code></a>.</p>
 <h2 id="entity-component-system">Entity Component System</h2>
 <p>Ada&#39;s heart is its ECS framework. It is inspired by engines and frameworks such as Bevy and RealityKit, but it is designed to feel natural in Swift.</p>
 <p>In an Entity Component System:</p>
@@ -286,7 +286,7 @@ world<span class="hljs-property">.insertResource</span>(<span class="hljs-type">
     </figure>
   
 <h3 id="commands">Commands</h3>
-<p>When a system needs to spawn or delete entities, or insert components, it can use <a href="https://docs.adaengine.org/documentation/adaecs/commands" target="_blank" rel="noreferrer"><code>Commands</code></a>. Commands are collected and then applied after the system finishes, which keeps system execution safe.</p>
+<p>When a system needs to spawn or delete entities, or insert components, it can use <a href="https://docs.adaengine.org/adaecs/commands" target="_blank" rel="noreferrer"><code>Commands</code></a>. Commands are collected and then applied after the system finishes, which keeps system execution safe.</p>
 
     <figure class="article-code-block">
       <figcaption>
@@ -303,7 +303,7 @@ world<span class="hljs-property">.insertResource</span>(<span class="hljs-type">
     </figure>
   
 <h3 id="local-values">Local values</h3>
-<p>Systems can keep local state with <a href="https://docs.adaengine.org/documentation/adaecs/local" target="_blank" rel="noreferrer"><code>Local</code></a>:</p>
+<p>Systems can keep local state with <a href="https://docs.adaengine.org/adaecs/local" target="_blank" rel="noreferrer"><code>Local</code></a>:</p>
 
     <figure class="article-code-block">
       <figcaption>
@@ -320,7 +320,7 @@ world<span class="hljs-property">.insertResource</span>(<span class="hljs-type">
     </figure>
   
 <h3 id="struct-systems">Struct systems</h3>
-<p>For more control, AdaECS also supports struct-based systems with <a href="https://docs.adaengine.org/documentation/adaecs/plainsystem(dependencies:)" target="_blank" rel="noreferrer"><code>@PlainSystem</code></a>:</p>
+<p>For more control, AdaECS also supports struct-based systems with <a href="https://docs.adaengine.org/adaecs/plainsystem(dependencies:)" target="_blank" rel="noreferrer"><code>@PlainSystem</code></a>:</p>
 
     <figure class="article-code-block">
       <figcaption>
@@ -395,7 +395,7 @@ world<span class="hljs-property">.spawn</span>(
     </figure>
   
 <h3 id="scriptable-objects">Scriptable objects</h3>
-<p>If you prefer a Unity-like workflow for some gameplay code, Ada provides <a href="https://docs.adaengine.org/documentation/adascene/scriptableobject" target="_blank" rel="noreferrer"><code>ScriptableObject</code></a> and <a href="https://docs.adaengine.org/documentation/adascene/scriptablecomponents" target="_blank" rel="noreferrer"><code>ScriptableComponents</code></a>:</p>
+<p>If you prefer a Unity-like workflow for some gameplay code, Ada provides <a href="https://docs.adaengine.org/adascene/scriptableobject" target="_blank" rel="noreferrer"><code>ScriptableObject</code></a> and <a href="https://docs.adaengine.org/adascene/scriptablecomponents" target="_blank" rel="noreferrer"><code>ScriptableComponents</code></a>:</p>
 
     <figure class="article-code-block">
       <figcaption>
@@ -436,7 +436,7 @@ world<span class="hljs-property">.spawn</span>(<span class="hljs-string">&quot;P
     </figure>
   
 <h3 id="views">Views</h3>
-<p>A view implements the <a href="https://docs.adaengine.org/documentation/adaui/view" target="_blank" rel="noreferrer"><code>View</code></a> protocol:</p>
+<p>A view implements the <a href="https://docs.adaengine.org/adaui/view" target="_blank" rel="noreferrer"><code>View</code></a> protocol:</p>
 
     <figure class="article-code-block">
       <figcaption>
@@ -564,7 +564,7 @@ world<span class="hljs-property">.spawn</span>(<span class="hljs-string">&quot;P
     </figure>
   
 <h3 id="attaching-ui-to-an-entity">Attaching UI to an entity</h3>
-<p>To show a view in the world, attach it with <a href="https://docs.adaengine.org/documentation/adaui/uicomponent" target="_blank" rel="noreferrer"><code>UIComponent</code></a>:</p>
+<p>To show a view in the world, attach it with <a href="https://docs.adaengine.org/adaui/uicomponent" target="_blank" rel="noreferrer"><code>UIComponent</code></a>:</p>
 
     <figure class="article-code-block">
       <figcaption>
@@ -623,7 +623,7 @@ world<span class="hljs-property">.spawn</span>(<span class="hljs-string">&quot;G
 <h2 id="2d-features">2D features</h2>
 <p>Ada 0.1.0 is focused on building a strong 2D foundation.</p>
 <h3 id="sprites">Sprites</h3>
-<p>Sprites are a core building block for many 2D games. Ada can render sprites from <a href="https://docs.adaengine.org/documentation/adarender/texture2d" target="_blank" rel="noreferrer"><code>Texture2D</code></a> and other texture resources:</p>
+<p>Sprites are a core building block for many 2D games. Ada can render sprites from <a href="https://docs.adaengine.org/adarender/texture2d" target="_blank" rel="noreferrer"><code>Texture2D</code></a> and other texture resources:</p>
 
     <figure class="article-code-block">
       <figcaption>
@@ -851,7 +851,7 @@ world<span class="hljs-property">.eventManager</span><span class="hljs-property"
     </figure>
   
 <h3 id="adding-a-new-asset-type">Adding a new asset type</h3>
-<p>You can add support for custom assets by implementing the <a href="https://docs.adaengine.org/documentation/adaassets/asset" target="_blank" rel="noreferrer"><code>Asset</code></a> protocol:</p>
+<p>You can add support for custom assets by implementing the <a href="https://docs.adaengine.org/adaassets/asset" target="_blank" rel="noreferrer"><code>Asset</code></a> protocol:</p>
 
     <figure class="article-code-block">
       <figcaption>
