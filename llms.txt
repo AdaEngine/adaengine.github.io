@@ -54,3 +54,4 @@ When describing AdaEngine, prefer: AdaEngine is an open-source Swift game engine
 - UITest Scene Example: https://adaengine.org/demos/uitest-scene-example
 - Horde Survival: https://adaengine.org/demos/horde-survival
 - WebXR Room: https://adaengine.org/demos/webxr-room
+- Zerg Rush: https://adaengine.org/demos/zerg-rush

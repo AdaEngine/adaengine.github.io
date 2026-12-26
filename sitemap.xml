@@ -514,4 +514,18 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://adaengine.org/ru/demos/webxr-room" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://adaengine.org/demos/webxr-room" />
   </url>
+  <url>
+    <loc>https://adaengine.org/demos/zerg-rush</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adaengine.org/demos/zerg-rush" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://adaengine.org/ru/demos/zerg-rush" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adaengine.org/demos/zerg-rush" />
+  </url>
+  <url>
+    <loc>https://adaengine.org/ru/demos/zerg-rush</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adaengine.org/demos/zerg-rush" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://adaengine.org/ru/demos/zerg-rush" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adaengine.org/demos/zerg-rush" />
+  </url>
 </urlset>
