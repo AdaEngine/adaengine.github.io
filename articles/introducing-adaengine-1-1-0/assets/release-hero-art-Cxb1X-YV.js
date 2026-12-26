@@ -1,4 +1,4 @@
-import{r as Vn,R as Eo}from"./remotion-DQ2fy8uw.js";import{m as Hl}from"./style-DVjLypjo.js";/**
+import{r as Vn,R as Eo}from"./remotion-DQ2fy8uw.js";import{m as Hl}from"./style-BmWT01wf.js";/**
  * @license
  * Copyright 2010-2025 Three.js Authors
  * SPDX-License-Identifier: MIT
