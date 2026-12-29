@@ -515,6 +515,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://adaengine.org/demos/webxr-room" />
   </url>
   <url>
+    <loc>https://adaengine.org/demos/firefly-current</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adaengine.org/demos/firefly-current" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://adaengine.org/ru/demos/firefly-current" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adaengine.org/demos/firefly-current" />
+  </url>
+  <url>
+    <loc>https://adaengine.org/ru/demos/firefly-current</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adaengine.org/demos/firefly-current" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://adaengine.org/ru/demos/firefly-current" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adaengine.org/demos/firefly-current" />
+  </url>
+  <url>
+    <loc>https://adaengine.org/demos/orbital-foundry</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adaengine.org/demos/orbital-foundry" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://adaengine.org/ru/demos/orbital-foundry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adaengine.org/demos/orbital-foundry" />
+  </url>
+  <url>
+    <loc>https://adaengine.org/ru/demos/orbital-foundry</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adaengine.org/demos/orbital-foundry" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://adaengine.org/ru/demos/orbital-foundry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adaengine.org/demos/orbital-foundry" />
+  </url>
+  <url>
     <loc>https://adaengine.org/demos/zerg-rush</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://adaengine.org/demos/zerg-rush" />
