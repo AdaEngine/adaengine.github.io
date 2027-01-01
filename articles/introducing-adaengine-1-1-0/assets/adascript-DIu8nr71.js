@@ -1,4 +1,4 @@
-import{c as l,r as c,C as t,a as r,b as o,d as s}from"./article-header-B0pb9zp4.js";import{R as e}from"./remotion-DQ2fy8uw.js";const a="https://github.com/AdaEngine/Ada/blob/2c8b930e/",n=a+"Sources/AdaScripting/AdaScripting.docc/",i=String.raw`@scriptable(id: "game.coin-hud")
+import{c as l,r as c,C as t,a as r,b as o,d as s}from"./article-header-NSXQDPBr.js";import{R as e}from"./remotion-DQ2fy8uw.js";const a="https://github.com/AdaEngine/Ada/blob/2c8b930e/",n=a+"Sources/AdaScripting/AdaScripting.docc/",i=String.raw`@scriptable(id: "game.coin-hud")
 class CoinHUD {
     @export var coins = 0;
 
